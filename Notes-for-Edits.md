@@ -1,6 +1,7 @@
 Pair Code Update:
 submit to staging
 Feedback
+
 	•	When a user enters their slack handle, it should save. Currently it doesn't. Additionally, it needs to be elegantly called out that if they mistype their slack handle they can change their slack handle in their profile. 
 
 	•	When a user clicks the pair button, if they have not entered a slack username take them to their account page and use req.flash to show an error stating their slack username is required. 
