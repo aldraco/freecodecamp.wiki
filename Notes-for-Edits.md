@@ -2,6 +2,10 @@ Pair Code Update:
 submit to staging
 Feedback
 
+change the edit comment to refresh online
+
+strengthen the error handling
+
 	•	When a user enters their slack handle, it should save. Currently it doesn't. Additionally, it needs to be elegantly called out that if they mistype their slack handle they can change their slack handle in their profile. 
 
 sort in ascending order, earliest requests first
