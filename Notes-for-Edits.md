@@ -1,12 +1,21 @@
 create the modal
+
 create a function to refresh the time
+
 have a timeout function running in global js
+
 when the timeout function expires
+
 	show the modal
+
 	if they don’t click the modal in time
+
 		take them offline
+
 		show another modal (change message?) that says they’re offline now
+
 	if they do click	
+
 		refresh their timer
 
 
